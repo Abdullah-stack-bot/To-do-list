@@ -1,0 +1,112 @@
+#todoit{
+    color: cornsilk;
+    border-radius: 10px;
+    background-color: #4a8383;
+    margin-left: 750px;
+    margin-top: 10px;
+    position: fixed;
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transition: 3s;
+}
+#todoit:hover{
+    background-color: #56bdbd;
+    color: rgb(241, 228, 174)
+}
+body {
+    background-color: #4a8383 ;
+}
+#label1{
+    color: rgb(248, 248, 248);
+    border-radius: 10px;
+    background-color: #000000;
+    margin-left: 680px;
+    margin-top: 200px;
+    position: fixed;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transition: 5s
+}
+#label1:hover{
+    color : black;
+    background-color: white;
+
+}
+#taskinput{
+    color: rgb(248, 248, 248);
+    border-radius: 10px;
+    background-color: #000000;
+    margin-left: 680px;
+    margin-top: 250px;
+    position: fixed;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#submit{
+    color: rgb(248, 248, 248);
+    border-radius: 10px;
+    background-color: #000000;
+    margin-left: 680px;
+    margin-top: 300px;
+    position: fixed;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    animation : submit 1s ease-in-out 1s infinite;
+}
+
+@keyframes  submit {
+    0%{
+        color: red;
+    
+    }
+    50%{
+        color: green;
+    }
+    100%{
+        color:yellow;
+    }
+    
+}
+
+#displayinput{
+    margin-top: 400px;
+    margin-left: 500px;
+}
+#text{
+    font-size: 20px;
+    font-family: Georgia;
+    font-style: bold;
+    color: white;
+}
+.donetask {
+    background-color: #a0c7c7;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.25s ease;
+    margin-left: 10px;
+}
+.donetask:hover {
+    background-color: #3b6e6e; /* darker shade of #4a8383 */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+.deletetask {
+    background-color: #a0c7c7;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.25s ease;
+}
+.deletetask:hover {
+    background-color: #3b6e6e; /* darker shade of #4a8383 */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
